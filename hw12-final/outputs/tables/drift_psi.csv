@@ -1,0 +1,27 @@
+feature,PSI,comparison,status
+host,0.15955733343841338,train(<=2019) vs test,moderate
+source_type,0.16564149033827472,train(<=2019) vs test,moderate
+AMC,0.00301031655695403,train(<=2019) vs test,stable
+AMP,0.03425234804917947,train(<=2019) vs test,stable
+AXO,0.00901889197115248,train(<=2019) vs test,stable
+AZI,0.0023885555253393967,train(<=2019) vs test,stable
+CHL,0.0058742256326777716,train(<=2019) vs test,stable
+CIP,0.018559751339915224,train(<=2019) vs test,stable
+COT,0.021414595098354784,train(<=2019) vs test,stable
+FIS,0.0010737706290606802,train(<=2019) vs test,stable
+FOX,0.003824226275756214,train(<=2019) vs test,stable
+GEN,1.1267860577368348e-05,train(<=2019) vs test,stable
+NAL,0.013377260203245207,train(<=2019) vs test,stable
+host,0.09107153159310923,control vs treatment,stable
+source_type,0.10084573729148141,control vs treatment,moderate
+AMC,0.0015460345641995512,control vs treatment,stable
+AMP,0.014247118675281382,control vs treatment,stable
+AXO,0.008623292459219535,control vs treatment,stable
+AZI,0.0006983105171718182,control vs treatment,stable
+CHL,0.0024354122742419404,control vs treatment,stable
+CIP,0.016793471364620977,control vs treatment,stable
+COT,0.009281390553008353,control vs treatment,stable
+FIS,0.0007366788373604227,control vs treatment,stable
+FOX,0.002264829279581162,control vs treatment,stable
+GEN,0.0001599229010220445,control vs treatment,stable
+NAL,0.016563063561247784,control vs treatment,stable

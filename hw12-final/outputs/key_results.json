@@ -1,0 +1,57 @@
+{
+  "data": {
+    "E. coli isolates used": 17865,
+    "years": "2013-2023",
+    "percent resistant": 45.4,
+    "intermediate removed": 341,
+    "other antibiotics used": [
+      "AMC",
+      "AMP",
+      "AXO",
+      "AZI",
+      "CHL",
+      "CIP",
+      "COT",
+      "FIS",
+      "FOX",
+      "GEN",
+      "NAL"
+    ],
+    "file sha256": "116831649876a47623040f76d50f806d2ac9940fde3a9983187159452696d7af"
+  },
+  "default model (RF, Scenario A, temporal split)": {
+    "ROC-AUC": "0.830 [0.819, 0.840]",
+    "recall (resistant)": "0.849 [0.836, 0.862]",
+    "precision": "0.697 [0.681, 0.712]",
+    "F1": "0.766 [0.754, 0.777]"
+  },
+  "Scenario B (metadata only), RF temporal ROC-AUC": "0.693 [0.680, 0.706]",
+  "majority baseline ROC-AUC / recall": "0.500 / 0.000",
+  "best configuration": "DecisionTree / Scenario A / temporal: ROC-AUC 0.832 [0.822, 0.842]",
+  "policy split (train 2013-16, test 2017+)": "CV AUC 0.821 -> test 0.825",
+  "placebo split (train 2013-14, test 2015-16)": "CV AUC 0.831 -> test 0.806",
+  "no-year sensitivity ROC-AUC": "0.834 (with year: 0.830)",
+  "significant comparisons after BH": "8 of 16",
+  "gold standard": {
+    "n": 100,
+    "label agreement": 1.0,
+    "kappa": 1.0,
+    "disagreement <= 1%": true
+  },
+  "errors (default model)": {
+    "false negatives": 395,
+    "false positives": 970
+  },
+  "importance similarity control vs treatment (Spearman rho)": 0.762,
+  "drift": {
+    "score PSI": 0.4908,
+    "KS statistic": 0.1678,
+    "label PSI": 0.0037
+  },
+  "MLOps checks": {
+    "MLflow logged": false,
+    "smoke test": true,
+    "contract tests": true,
+    "headline reproduced": true
+  }
+}

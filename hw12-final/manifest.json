@@ -1,0 +1,100 @@
+{
+  "project": "CIS731 tetracycline resistance prediction",
+  "run_started_utc": "2026-12-08T22:02:17+00:00",
+  "provenance": {
+    "source": "FDA NARMS - Food Producing Animals, Cecal 2013-present",
+    "source_page": "https://www.fda.gov/animal-veterinary/national-antimicrobial-resistance-monitoring-system/integrated-reportssummaries",
+    "data_url": "https://www.fda.gov/media/93351/download?attachment",
+    "file": "data/CVM-NARMS-Cecal.xlsx",
+    "file_modified": "2026-11-01T17:29:09",
+    "sha256": "116831649876a47623040f76d50f806d2ac9940fde3a9983187159452696d7af",
+    "rows": 74701,
+    "columns": 201,
+    "n_ecoli": 18272,
+    "n_model_rows": 17865,
+    "n_intermediate_removed": 341
+  },
+  "dropped_drugs": {
+    "CIP2": "duplicate column",
+    "CTC": "tetracycline class (leakage)",
+    "DOX": "tetracycline class (leakage)",
+    "KAN": "95% missing",
+    "MER": "not tested in every year",
+    "STR": "31% missing",
+    "SUF": "duplicate column",
+    "TET": "tetracycline class (leakage)",
+    "TGC": "tetracycline class (leakage)",
+    "TIO": "82% missing"
+  },
+  "config": {
+    "seed": 42,
+    "temporal_train_end": 2019,
+    "policy_year": 2017,
+    "placebo": [
+      2014,
+      2015,
+      2016
+    ],
+    "tet_breakpoints": {
+      "S_max": 4,
+      "R_min": 16
+    },
+    "max_missing": 0.3,
+    "gold_n": 100,
+    "n_boot": 1000,
+    "fast_mode": false
+  },
+  "features": {
+    "A": [
+      "host",
+      "source_type",
+      "year",
+      "drug_AMC",
+      "drug_AMP",
+      "drug_AXO",
+      "drug_AZI",
+      "drug_CHL",
+      "drug_CIP",
+      "drug_COT",
+      "drug_FIS",
+      "drug_FOX",
+      "drug_GEN",
+      "drug_NAL"
+    ],
+    "B": [
+      "host",
+      "source_type",
+      "year"
+    ]
+  },
+  "default_model": {
+    "name": "RandomForest",
+    "features": "A",
+    "split": "temporal",
+    "best_params": {
+      "clf__max_depth": null,
+      "clf__min_samples_leaf": 5
+    }
+  },
+  "headline_metric": {
+    "name": "test_roc_auc",
+    "value": 0.8297549805755192,
+    "tolerance": 0.01
+  },
+  "versions": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.6.1",
+    "matplotlib": "3.10.0",
+    "seaborn": "0.13.2",
+    "joblib": "1.6.0",
+    "openpyxl": "3.1.5",
+    "mlflow": "3.18.0",
+    "pytest": "9.2.0"
+  },
+  "lockfile_sha256": "4601227919ca68ccab15388acbc397c3966c71d3fece6d93c44dce2f38bb326a",
+  "processed_data_sha256": "e10d7099ec3db991edbd0bbc73fb4f5eb9788fb6183cae9dfadf839864d89e5c",
+  "model_registry": "tet-resistance-rf (MLflow, package/mlflow/mlflow.db)"
+}

@@ -1,0 +1,27 @@
+{
+  "features": [
+    "host",
+    "source_type",
+    "year",
+    "drug_AMC",
+    "drug_AMP",
+    "drug_AXO",
+    "drug_AZI",
+    "drug_CHL",
+    "drug_CIP",
+    "drug_COT",
+    "drug_FIS",
+    "drug_FOX",
+    "drug_GEN",
+    "drug_NAL"
+  ],
+  "categorical": [
+    "host",
+    "source_type"
+  ],
+  "numeric": [
+    "year"
+  ],
+  "drug_values": "1 = resistant, 0 = not resistant, empty = not tested",
+  "threshold": 0.5
+}

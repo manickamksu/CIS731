@@ -1,0 +1,43 @@
+artifact_path: file:///content/mlflow/artifacts/models/m-6d735bf88ef644acaac4b6dd2879bc47/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.18
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.6.1
+    skops_trusted_types: null
+is_signature_from_type_hint: false
+mlflow_version: 3.18.0
+model_id: m-6d735bf88ef644acaac4b6dd2879bc47
+model_size_bytes: 3060905
+model_uuid: m-6d735bf88ef644acaac4b6dd2879bc47
+prompts: null
+run_id: 5fff768b244c41e5b8227bf5d9abcdbb
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "string", "name": "host", "required": true}, {"type": "string",
+    "name": "source_type", "required": true}, {"type": "long", "name": "year", "required":
+    true}, {"type": "double", "name": "drug_AMC", "required": true}, {"type": "double",
+    "name": "drug_AMP", "required": true}, {"type": "double", "name": "drug_AXO",
+    "required": true}, {"type": "double", "name": "drug_AZI", "required": true}, {"type":
+    "double", "name": "drug_CHL", "required": true}, {"type": "double", "name": "drug_CIP",
+    "required": true}, {"type": "double", "name": "drug_COT", "required": true}, {"type":
+    "double", "name": "drug_FIS", "required": true}, {"type": "double", "name": "drug_FOX",
+    "required": true}, {"type": "double", "name": "drug_GEN", "required": true}, {"type":
+    "double", "name": "drug_NAL", "required": true}]'
+  outputs: '[{"type": "long", "required": true}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-12-08 22:13:39.810756'

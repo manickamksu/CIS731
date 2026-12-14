@@ -1,0 +1,6 @@
+isolate_id,host,source_type,year,drug_AMC,drug_AMP,drug_AXO,drug_AZI,drug_CHL,drug_CIP,drug_COT,drug_FIS,drug_FOX,drug_GEN,drug_NAL
+12338,Cattle,Beef,2020,0.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,0.0,1.0,1.0
+12339,Turkey,Poultry,2020,0.0,1.0,0.0,0.0,1.0,1.0,1.0,1.0,0.0,1.0,0.0
+12340,Swine,Market Hogs,2020,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0
+12341,Swine,Market Hogs,2020,0.0,1.0,0.0,0.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0
+12342,Cattle,Beef,2020,1.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0
